@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<!--
+  HOW TO CUSTOMIZE THIS PAGE
+  ==========================
+  1. Search for "MEMORY 1", "MEMORY 2" etc. in the Memories section and replace
+     the placeholder text with your real memories of you and Mercy.
+  2. Search for "LETTER ONE", "LETTER TWO", "LETTER THREE" and replace the
+     drafted letters with your own words if you'd like — or keep them and
+     just tweak details so they sound like you.
+  3. Replace "Mercy" anywhere you'd like with a nickname you actually use.
+  4. This page is now split into 3 files: index.html, style.css, script.js.
+     Keep all three in the same folder — the page won't work if any is missing.
+  5. To publish: upload the folder to any free host (Netlify, Vercel, GitHub
+     Pages) or just send her all three files together — it works offline too.
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Mercy — I Keep Dreaming of You</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500;1,600&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sky-gradient"></div>
+<canvas id="stars"></canvas>
+<div class="moon"></div>
+
+<div class="cloud c1"><svg viewBox="0 0 200 80" xmlns="http://www.w3.org/2000/svg"><ellipse cx="60" cy="50" rx="55" ry="24" fill="#fdf6f0"/><ellipse cx="110" cy="38" rx="45" ry="28" fill="#fdf6f0"/><ellipse cx="150" cy="52" rx="35" ry="18" fill="#fdf6f0"/></svg></div>
+<div class="cloud c2"><svg viewBox="0 0 200 80" xmlns="http://www.w3.org/2000/svg"><ellipse cx="60" cy="50" rx="55" ry="24" fill="#fdf6f0"/><ellipse cx="110" cy="38" rx="45" ry="28" fill="#fdf6f0"/></svg></div>
+<div class="cloud c3"><svg viewBox="0 0 200 80" xmlns="http://www.w3.org/2000/svg"><ellipse cx="60" cy="50" rx="55" ry="24" fill="#fdf6f0"/><ellipse cx="120" cy="40" rx="50" ry="26" fill="#fdf6f0"/><ellipse cx="160" cy="55" rx="30" ry="16" fill="#fdf6f0"/></svg></div>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="eyebrow">for Mercy</div>
+  <h1>Even my dreams keep<br>reaching for you.</h1>
+  <p>A few letters, a few memories, and everything I should have said sooner. Scroll slowly — this one's just for you.</p>
+
+  <div class="dreamcatcher-wrap">
+    <svg viewBox="0 0 400 480" xmlns="http://www.w3.org/2000/svg">
+      <!-- hoop -->
+      <circle cx="200" cy="130" r="95" fill="none" stroke="#e3c17c" stroke-width="6"/>
+      <circle cx="200" cy="130" r="95" fill="none" stroke="#fbe9c9" stroke-width="1.5" opacity="0.6"/>
+      <!-- web -->
+      <g stroke="#e3c17c" stroke-width="1.4" fill="none" opacity="0.85">
+        <circle cx="200" cy="130" r="70"/>
+        <circle cx="200" cy="130" r="46"/>
+        <circle cx="200" cy="130" r="22"/>
+        <line x1="200" y1="35" x2="200" y2="225"/>
+        <line x1="105" y1="130" x2="295" y2="130"/>
+        <line x1="133" y1="63" x2="267" y2="197"/>
+        <line x1="133" y1="197" x2="267" y2="63"/>
+        <line x1="163" y1="41" x2="237" y2="219"/>
+        <line x1="163" y1="219" x2="237" y2="41"/>
+      </g>
+      <!-- hanging thread -->
+      <line x1="200" y1="35" x2="200" y2="8" stroke="#e3c17c" stroke-width="2"/>
+      <!-- feathers hanging -->
+      <g class="feather" data-memory="1" transform="translate(140,225)">
+        <line x1="0" y1="0" x2="0" y2="40" stroke="#e3c17c" stroke-width="1.5"/>
+        <path d="M0,40 C-16,55 -16,90 0,110 C16,90 16,55 0,40 Z" fill="#f8d6e2" opacity="0.9"/>
+        <line x1="0" y1="45" x2="0" y2="105" stroke="#e79bb0" stroke-width="1"/>
+      </g>
+      <g class="feather" data-memory="2" transform="translate(200,225)">
+        <line x1="0" y1="0" x2="0" y2="55" stroke="#e3c17c" stroke-width="1.5"/>
+        <path d="M0,55 C-16,70 -16,108 0,130 C16,108 16,70 0,55 Z" fill="#cdb8e6" opacity="0.9"/>
+        <line x1="0" y1="60" x2="0" y2="124" stroke="#9d84c4" stroke-width="1"/>
+      </g>
+      <g class="feather" data-memory="3" transform="translate(260,225)">
+        <line x1="0" y1="0" x2="0" y2="35" stroke="#e3c17c" stroke-width="1.5"/>
+        <path d="M0,35 C-14,48 -14,80 0,98 C14,80 14,48 0,35 Z" fill="#f3b8cd" opacity="0.9"/>
+        <line x1="0" y1="40" x2="0" y2="93" stroke="#c76d8d" stroke-width="1"/>
+      </g>
+      <g class="feather" data-memory="4" transform="translate(200,300)">
+        <line x1="0" y1="0" x2="0" y2="30" stroke="#e3c17c" stroke-width="1.5"/>
+        <path d="M0,30 C-12,42 -12,70 0,86 C12,70 12,42 0,30 Z" fill="#fdf6f0" opacity="0.9"/>
+        <line x1="0" y1="34" x2="0" y2="80" stroke="#d8b98f" stroke-width="1"/>
+      </g>
+    </svg>
+  </div>
+
+  <div class="scroll-cue">TOUCH A FEATHER, THEN KEEP SCROLLING ↓</div>
+</section>
+
+<div id="memory-note" class="memory-note">
+  <span id="memory-text"></span>
+  <span class="close-note" onclick="closeMemory()">close</span>
+</div>
+
+<!-- ================= MEMORIES ================= -->
+<section id="memories">
+  <div class="section-inner">
+    <h2 class="section-title italic">Dreams I keep replaying</h2>
+    <p class="section-subtitle">Some nights I still catch myself somewhere back in these — replace these with our own, Mercy would know the real ones.</p>
+    <div class="memory-grid">
+      <div class="memory-card">"MEMORY 1 — the first time you laughed at one of my terrible jokes, and I knew I was in trouble."</div>
+      <div class="memory-card">"MEMORY 2 — that quiet night we stayed up talking about nothing, until the sky outside turned orange."</div>
+      <div class="memory-card">"MEMORY 3 — the way you'd fall asleep mid-sentence, and I'd just sit there thinking how lucky I was."</div>
+      <div class="memory-card">"MEMORY 4 — every small, ordinary moment with you that somehow felt like home."</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= LETTERS ================= -->
+<section id="letters">
+  <div class="section-inner">
+    <h2 class="section-title italic">Letters I should have sent sooner</h2>
+    <p class="section-subtitle">Tap each one to open it.</p>
+
+    <div class="letters-row">
+
+      <div class="letter" onclick="this.classList.toggle('open')">
+        <div class="letter-head">
+          <h3>I'm sorry</h3>
+          <div class="seal"></div>
+        </div>
+        <div class="letter-body">
+          <p>Mercy, I've written this in my head more times than I can count, and every version starts the same way — I'm sorry. Not the kind of sorry that's said just to end an argument, but the kind that sits with what it actually cost you.</p>
+          <p>LETTER ONE — replace this paragraph with the specific thing you're sorry for. Be plain and honest here; it will mean more than any pretty phrase could.</p>
+          <p>I know sorry doesn't undo it. I'm not asking you to pretend it didn't happen. I just needed you to know that I see it clearly now, and I'm not looking away from it anymore.</p>
+          <p class="sign-off">— yours, still</p>
+        </div>
+      </div>
+
+      <div class="letter" onclick="this.classList.toggle('open')">
+        <div class="letter-head">
+          <h3>What I miss</h3>
+          <div class="seal"></div>
+        </div>
+        <div class="letter-body">
+          <p>I miss the small things most. Your laugh through the phone before I even said anything funny. The way you'd steal the last bite off my plate like it was your right.</p>
+          <p>LETTER TWO — add two or three real, specific things you miss about her and your life together. Specifics will land far more than generic lines.</p>
+          <p>I keep dreaming of you, Mercy — not the big dramatic kind of dream, just ordinary ones. Us making breakfast. Us arguing about something silly. Us, just being us. I wake up and reach for that, and it isn't there.</p>
+          <p class="sign-off">— still dreaming</p>
+        </div>
+      </div>
+
+      <div class="letter" onclick="this.classList.toggle('open')">
+        <div class="letter-head">
+          <h3>I want you back</h3>
+          <div class="seal"></div>
+        </div>
+        <div class="letter-body">
+          <p>This is the one I was most afraid to write, because it means putting down exactly what I want instead of hiding behind maybe. So here it is, plainly: I want you back.</p>
+          <p>LETTER THREE — say what's changed, what you've learned, and what you're actually offering differently this time. This is the part that has to be true, not just hopeful.</p>
+          <p>I'm not asking you to answer today. I just needed you to have this, so you'd know exactly where I stand, without any doubt.</p>
+          <p class="sign-off">— all of me</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= APOLOGY / FINAL ================= -->
+<section class="apology">
+  <div class="section-inner">
+    <h2 class="section-title italic">Before you close this</h2>
+    <p>I know words on a screen can only do so much. But I wanted you to have something you could come back to, on the nights you're not sure — proof that this isn't nothing to me, that you were never nothing to me.</p>
+    <p>I'm sorry, Mercy. And I'm here, whenever and however you're ready.</p>
+
+    <button class="reveal-btn" onclick="revealFinal()">if you're ready, tap here</button>
+
+    <div class="final-message" id="finalMessage">
+      <p class="display">I love you. I'm sorry. I want you back.</p>
+    </div>
+  </div>
+</section>
+
+<footer>made with everything I have left to say</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
